@@ -1,0 +1,58 @@
+metabolite,reaction,reaction_name,gpr,n_genes,genes
+C14819__extr,TR0010516_CYTMEM__plas,1.0 Fe3+ (extr) <=> 1.0 Fe3+ (cyto),CPAR2_205670 or CPAR2_403610 or CPAR2_602600 or CPAR2_700380 or CPAR2_301150 or CPAR2_805710 or CPAR2_803540 or CPAR2_106940 or CPAR2_204300 or CPAR2_203880 or CPAR2_102220 or CPAR2_702380 or CPAR2_103750 or CPAR2_103640 or CPAR2_302390 or CPAR2_213780 or CPAR2_206320 or CPAR2_105050 or CPAR2_803500,19,CPAR2_102220;CPAR2_103640;CPAR2_103750;CPAR2_105050;CPAR2_106940;CPAR2_203880;CPAR2_204300;CPAR2_205670;CPAR2_206320;CPAR2_213780;CPAR2_301150;CPAR2_302390;CPAR2_403610;CPAR2_602600;CPAR2_700380;CPAR2_702380;CPAR2_803500;CPAR2_803540;CPAR2_805710
+C14819__extr,EX_C14819__extr,Drain to C14819_Fe3+_Fe,,0,
+C14819__extr,Ex_C14819__extr,C14819__extr <-> lumen,,0,
+C14819__extr,TR1900004_CYTMEM__plas,1.0 Fe3+ (extr) + 1.0 H+ (extr) <=> 1.0 H+ (cyto) + 1.0 Fe3+ (cyto),CPAR2_213200,1,CPAR2_213200
+C14819__extr,TO0010516_PLAS__plas,1.0 Fe3+ (extr) => 1.0 Fe3+ (cyto),CPAR2_603590 and CPAR2_805630,2,CPAR2_603590;CPAR2_805630
+C14819__extr,TO0010516_EXTR__plas,1.0 Fe3+ (extr) => 1.0 Fe3+ (cyto),CPAR2_210100 and CPAR2_603600,2,CPAR2_210100;CPAR2_603600
+C14819__extr,TZ2900003_CYTMEM__plas,1.0 Fe3+ (cyto) + 1.0 H+ (extr) => 1.0 Fe3+ (extr) + 1.0 H+ (cyto),CPAR2_212100,1,CPAR2_212100
+C14819__extr,TO0010516_CYTMEM__plas,1.0 Fe3+ (extr) => 1.0 Fe3+ (cyto),(CPAR2_210100 and CPAR2_603600) or CPAR2_304050 or (CPAR2_603590 and CPAR2_805630) or CPAR2_806710 or CPAR2_210740 or CPAR2_806720 or CPAR2_700570,9,CPAR2_210100;CPAR2_210740;CPAR2_304050;CPAR2_603590;CPAR2_603600;CPAR2_700570;CPAR2_805630;CPAR2_806710;CPAR2_806720
+C14818__extr,TZ2900029_CYTMEM__plas,1.0 H+ (extr) + 1.0 Fe2+ (cyto) <=> 1.0 Fe2+ (extr) + 1.0 H+ (cyto),CPAR2_407600,1,CPAR2_407600
+C14818__extr,TR0000021_CYTMEM__plas,1.0 Fe2+ (extr) <=> 1.0 Fe2+ (cyto),CPAR2_205670 or CPAR2_403610 or CPAR2_602600 or CPAR2_700380 or CPAR2_301150 or CPAR2_805710 or CPAR2_106940 or CPAR2_204300 or CPAR2_405240 or CPAR2_203880 or CPAR2_102220 or CPAR2_702380 or CPAR2_103750 or CPAR2_103640 or CPAR2_302390 or CPAR2_213780 or CPAR2_206320 or CPAR2_105050 or CPAR2_803500,19,CPAR2_102220;CPAR2_103640;CPAR2_103750;CPAR2_105050;CPAR2_106940;CPAR2_203880;CPAR2_204300;CPAR2_205670;CPAR2_206320;CPAR2_213780;CPAR2_301150;CPAR2_302390;CPAR2_403610;CPAR2_405240;CPAR2_602600;CPAR2_700380;CPAR2_702380;CPAR2_803500;CPAR2_805710
+C14818__extr,EX_C14818__extr,Drain to C14818_Fe2+_Fe,,0,
+C14818__extr,TO0000021_EXTR__plas,1.0 Fe2+ (extr) => 1.0 Fe2+ (cyto),(CPAR2_603600 and CPAR2_700570) or (CPAR2_210100 and CPAR2_603600),3,CPAR2_210100;CPAR2_603600;CPAR2_700570
+C14818__extr,Ex_C14818__extr,C14818__extr <-> lumen,,0,
+C14818__extr,TO0000021_CYTMEM__plas,1.0 Fe2+ (extr) => 1.0 Fe2+ (cyto),CPAR2_803120 or (CPAR2_210100 and CPAR2_603600) or CPAR2_304050 or (CPAR2_603590 and CPAR2_805630),6,CPAR2_210100;CPAR2_304050;CPAR2_603590;CPAR2_603600;CPAR2_803120;CPAR2_805630
+C14818__extr,TO0000021_PLAS__plas,1.0 Fe2+ (extr) => 1.0 Fe2+ (cyto),(CPAR2_603600 and CPAR2_700570) or (CPAR2_603590 and CPAR2_805630),4,CPAR2_603590;CPAR2_603600;CPAR2_700570;CPAR2_805630
+C00032__extr,TR2900308_CYTMEM__plas,1.0 Heme (cyto) + 1.0 Adenine (extr) <=> 1.0 Adenine (cyto) + 1.0 Heme (extr),CPAR2_303940 or CPAR2_303940 or CPAR2_303940,1,CPAR2_303940
+C00032__extr,TR0000028_CYTMEM__plas,1.0 Heme (extr) <=> 1.0 Heme (cyto),CPAR2_204300,1,CPAR2_204300
+C00032__extr,EX_C00032__extr,Drain to C00032_Heme_C34H32FeN4O4,,0,
+C14818__cyto,R02864__cyto,Siroheme + 2 H+ <=> Fe2+ + Sirohydrochlorin,CPAR2_210690 or CPAR2_808950,2,CPAR2_210690;CPAR2_808950
+C14818__cyto,R00078__cyto,Oxygen + 4 Fe2+ + 4 H+ => 4 Fe3+ + 2 H2O,CPAR2_302320,1,CPAR2_302320
+C14818__cyto,R00310__cyto,Protoporphyrin + Fe2+ <=> Heme + 2 H+,CPAR2_406320,1,CPAR2_406320
+C14818__cyto,R00092__cyto,NAD+ + 2 Fe2+ <=> NADH + H+ + 2 Fe3+,CPAR2_300130 or CPAR2_210120,2,CPAR2_210120;CPAR2_300130
+C14818__cyto,R09541__cyto,2 Fe2+ + NADP+ + H+ <=> 2 Fe3+ + NADPH,CPAR2_401740 or CPAR2_808110 or CPAR2_210140 or CPAR2_300620 or CPAR2_210110 or CPAR2_300630 or CPAR2_808120,7,CPAR2_210110;CPAR2_210140;CPAR2_300620;CPAR2_300630;CPAR2_401740;CPAR2_808110;CPAR2_808120
+C00999__cyto,R12205__cyto,"Linoleoyl-CoA + 2 Ferrocytochrome b5 + Oxygen + 2 H+ <=> (9Z,12Z,15Z)-Octadecatrienoyl-CoA + 2 Ferricytochrome b5 + 2 H2O",CPAR2_801860,1,CPAR2_801860
+C00999__cyto,R07505__cyto,"Episterol + 2 Ferrocytochrome b5 + Oxygen + 2 H+ <=> 5,7,24(28)-Ergostatrienol + 2 Ferricytochrome b5 + 2 H2O",CPAR2_105550,1,CPAR2_105550
+C00999__cyto,R12403__cyto,"4alpha-Methylzymosterol + 6 Ferrocytochrome b5 + 3 Oxygen + 6 H+ <=> 4alpha-Carboxy-5alpha-cholesta-8,24-dien-3beta-ol + 6 Ferricytochrome b5 + 4 H2O",CPAR2_801410 or CPAR2_400970,2,CPAR2_400970;CPAR2_801410
+C00999__cyto,R05733__cyto,4alpha-Hydroxymethyl-4beta-methyl-5alpha-cholest-7-en-3beta-ol + 2 Ferrocytochrome b5 + Oxygen + 2 H+ <=> 3beta-Hydroxy-4beta-methyl-5alpha-cholest-7-ene-4alpha-carbaldehyde + 2 Ferricytochrome b5 + 2 H2O,CPAR2_801410 or CPAR2_400970,2,CPAR2_400970;CPAR2_801410
+C00999__cyto,R04501__cyto,"4,4-Dimethyl-5alpha-cholest-7-en-3beta-ol + 2 Ferrocytochrome b5 + Oxygen + 2 H+ <=> 4alpha-Hydroxymethyl-4beta-methyl-5alpha-cholest-7-en-3beta-ol + 2 Ferricytochrome b5 + H2O",,0,
+C00999__cyto,R07509__cyto,14-Demethyllanosterol + 6 Ferrocytochrome b5 + 3 Oxygen + 6 H+ <=> 4alpha-Methylzymosterol-4-carboxylate + 6 Ferricytochrome b5 + 4 H2O,CPAR2_801410 or CPAR2_400970,2,CPAR2_400970;CPAR2_801410
+C00999__cyto,R12173__cyto,Palmitoyl-CoA + 2 Ferrocytochrome b5 + Oxygen + 2 H+ <=> Palmitoleoyl-CoA + 2 Ferricytochrome b5 + 2 H2O,CPAR2_406570 or CPAR2_206900,2,CPAR2_206900;CPAR2_406570
+C00999__cyto,R07491__cyto,Episterol + 2 Ferrocytochrome b5 + Oxygen + 2 H+ <=> 5-Dehydroepisterol + 2 Ferricytochrome b5 + 2 H2O,CPAR2_105550,1,CPAR2_105550
+C00999__cyto,R07215__cyto,Lathosterol + 2 Ferrocytochrome b5 + Oxygen + 2 H+ <=> 7-Dehydrocholesterol + 2 Ferricytochrome b5 + 2 H2O,,0,
+C00999__cyto,R10057__cyto,"4,4-Dimethyl-5alpha-cholest-7-en-3beta-ol + 6 Ferrocytochrome b5 + 3 Oxygen + 6 H+ <=> 3beta-Hydroxy-4beta-methyl-5alpha-cholest-7-ene-4alpha-carboxylate + 6 Ferricytochrome b5 + 4 H2O",CPAR2_801410 or CPAR2_400970,2,CPAR2_400970;CPAR2_801410
+C00999__cyto,R05734__cyto,3beta-Hydroxy-4beta-methyl-5alpha-cholest-7-ene-4alpha-carbaldehyde + 2 Ferrocytochrome b5 + Oxygen + 2 H+ <=> 3beta-Hydroxy-4beta-methyl-5alpha-cholest-7-ene-4alpha-carboxylate + 2 Ferricytochrome b5 + H2O,CPAR2_400970 or CPAR2_801410,2,CPAR2_400970;CPAR2_801410
+C00999__cyto,R00100__cyto,NADH + 2 Ferricytochrome b5 <=> NAD+ + 2 Ferrocytochrome b5 + H+,CPAR2_701440 or CPAR2_601800 or CPAR2_106840 or CPAR2_500950,4,CPAR2_106840;CPAR2_500950;CPAR2_601800;CPAR2_701440
+C00999__cyto,R07486__cyto,Delta7-Avenasterol + 2 Ferrocytochrome b5 + Oxygen + 2 H+ <=> 5-Dehydroavenasterol + 2 Ferricytochrome b5 + 2 H2O,CPAR2_105550,1,CPAR2_105550
+C00999__cyto,R08539__cyto,NADPH + 2 Ferricytochrome b5 <=> NADP+ + 2 Ferrocytochrome b5,CPAR2_301960,1,CPAR2_301960
+C00999__cyto,R11043__cyto,Oleoyl-CoA + 2 Ferrocytochrome b5 + Oxygen + 2 H+ <=> Linoleoyl-CoA + 2 Ferricytochrome b5 + 2 H2O,CPAR2_603730,1,CPAR2_603730
+C00999__cyto,EX_Ferrocytochrome__cyto,,,0,
+C00999__cyto,R06519__cyto,Dihydroceramide + 2 Ferrocytochrome b5 + Oxygen + 2 H+ <=> N-Acylsphingosine + 2 Ferricytochrome b5 + 2 H2O,CPAR2_100060,1,CPAR2_100060
+C00999__cyto,R02222__cyto,Stearoyl-CoA + 2 Ferrocytochrome b5 + Oxygen + 2 H+ <=> Oleoyl-CoA + 2 Ferricytochrome b5 + 2 H2O,CPAR2_206900 or CPAR2_406570,2,CPAR2_206900;CPAR2_406570
+C00032__cyto,R02480__cyto,Cytochrome c <=> Apocytochrome c + Heme,CPAR2_303860 or CPAR2_400610,2,CPAR2_303860;CPAR2_400610
+C00125__cyto,R00197__cyto,(R)-Lactate + 2 Ferricytochrome c => Pyruvate + 2 Ferrocytochrome c + 2 H+,,0,
+C00125__cyto,TI6900007_CYTMEM__plas,1.0 Ferricytochrome c (cyto) + 1.0 H+ (cyto) + 1.0 Ubiquinol (cyto) => 1.0 Ferrocytochrome c (cyto) + 1.0 Ubiquinone (cyto) + 1.0 H+ (extr),CPAR2_806050 or CPAR2_210070 or CPAR2_210070,2,CPAR2_210070;CPAR2_806050
+C00125__cyto,R07679__cyto,Ascorbate + 2 Ferricytochrome c <=> Dehydroascorbate + 2 Ferrocytochrome c + 2 H+,,0,
+C00125__cyto,EX_Ferricytochrome__cyto,,,0,
+C00125__cyto,TI6900011_CYTMEM__plas,1.0 Ferricytochrome c (cyto) + 1.0 Phylloquinol (cyto) + 1.0 H+ (cyto) => 1.0 Ferrocytochrome c (cyto) + 1.0 Phylloquinone (cyto) + 1.0 H+ (extr),CPAR2_806050 or CPAR2_210070 or CPAR2_210070,2,CPAR2_210070;CPAR2_806050
+C00125__cyto,R00017__cyto,Hydrogen peroxide + 2 Ferrocytochrome c <=> 2 Ferricytochrome c + 2 H2O,CPAR2_102830,1,CPAR2_102830
+C22154__mito,R12424__mito,[Glycine cleavage system H]-N6-octanoyl-L-lysine + [Fe-S] cluster scaffold protein carrying a [4Fe-4S]2+ cluster + 2 S-Adenosyl-L-methionine + 2 Reduced [2Fe-2S] ferredoxin + 8 H+ <=> Dihydrolipoylprotein + [Fe-S] cluster scaffold protein + 2 Hydrogen sulfide + 4 Fe2+ + 2 L-Methionine + 2 5'-Deoxyadenosine + 2 Oxidized [2Fe-2S] ferredoxin,CPAR2_401640,1,CPAR2_401640
+C22154__mito,R12423__mito,[Lipoyl-carrier protein E2]-N6-octanoyl-L-lysine + [Fe-S] cluster scaffold protein carrying a [4Fe-4S]2+ cluster + 2 S-Adenosyl-L-methionine + 2 Reduced [2Fe-2S] ferredoxin + 8 H+ <=> Enzyme N6-(dihydrolipoyl)lysine + [Fe-S] cluster scaffold protein + 2 Hydrogen sulfide + 4 Fe2+ + 2 L-Methionine + 2 5'-Deoxyadenosine + 2 Oxidized [2Fe-2S] ferredoxin,CPAR2_401640,1,CPAR2_401640
+C00126__mito,T02161__mito,1.5 H+ (mito) + 2 Ferricytochrome c (mito) + Ubiquinol-9 (mito) => Ubiquinone-9 (mito) + 1.5 H+ (cyto) + 2 Ferrocytochrome c (mito),CPAR2_806050 or CPAR2_210070,2,CPAR2_210070;CPAR2_806050
+C00126__mito,R00081__mito,Oxygen + 4 Ferrocytochrome c + 4 H+ => 4 Ferricytochrome c + 2 H2O,,0,
+C00999__mito,R00100__mito,NADH + 2 Ferricytochrome b5 <=> NAD+ + 2 Ferrocytochrome b5 + H+,CPAR2_601800 or CPAR2_500950 or CPAR2_701440 or CPAR2_106840,4,CPAR2_106840;CPAR2_500950;CPAR2_601800;CPAR2_701440
+C00999__mito,R12205__mito,"Linoleoyl-CoA + 2 Ferrocytochrome b5 + Oxygen + 2 H+ <=> (9Z,12Z,15Z)-Octadecatrienoyl-CoA + 2 Ferricytochrome b5 + 2 H2O",CPAR2_801860,1,CPAR2_801860
+C00996__pero,R12205__pero,"Linoleoyl-CoA + 2 Ferrocytochrome b5 + Oxygen + 2 H+ <=> (9Z,12Z,15Z)-Octadecatrienoyl-CoA + 2 Ferricytochrome b5 + 2 H2O",CPAR2_801860,1,CPAR2_801860
+fe2_u,EX_u_fe2,EX fe2 (lumen->env),,0,
+fe3_u,EX_u_fe3,EX fe3 (lumen->env),,0,

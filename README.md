@@ -167,3 +167,24 @@ conditional on them.
 ## License
 
 See `LICENSE`.
+
+## Iron sensitivity analyses (second revision)
+
+Added in response to reviewer comments on the second revision.
+
+| Script | What it does |
+|---|---|
+| `31_plot_solo_iron.py` | Solo growth of each organism across the inorganic iron range |
+| `32_iron_genes.py` | Iron-associated metabolites, reactions and genes in iDC1003 |
+| `33_split_iron_genes.py` | Splits the iron gene set into uptake and cofactor groups |
+| `34_iron_depletion_rescue.py` | Solo growth with inorganic iron reduced to zero, with and without heme |
+| `35_iron_flux_diagnostics.py` | Where iron is used in each model, and the biomass iron content |
+| `36_cp_iron_passthrough.py` | Traces the fungal Fe2+ in, Fe3+ out flux and its gene associations |
+| `37_joint_iron_competition.py` | Interaction classes with the fungal iron exchange blocked |
+| `38_iron_mechanism_detail.py` | Reaction-level detail of the iron transfer, and bacterial iron transporters |
+| `39_iron_accounting_loopless_fva.py` | Full flux accounting, loopless FBA and biomass FVA |
+| `40_shared_nutrient_partition.py` | Shared lumen metabolite partitioning before and after blocking |
+
+The gene set comparison with published expression data under iron limitation
+(GSE33462) uses `results/model_genes.csv` together with the supplementary table
+of Ding et al. 2011; the enrichment test is reported in the manuscript.
